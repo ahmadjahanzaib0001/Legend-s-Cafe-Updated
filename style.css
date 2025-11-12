@@ -1,0 +1,95 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #ffe6f2, #fff0f5);
+  text-align: center;
+  margin: 0;
+  color: #444;
+}
+
+.container {
+  padding: 40px;
+}
+
+h1 {
+  color: #ff3399;
+  font-size: 2.5rem;
+  margin-bottom: 0.2em;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 2em;
+  font-size: 1.2rem;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.item {
+  background: #ff99cc;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.item:hover {
+  background: #ff66b2;
+  transform: scale(1.05);
+}
+
+#orderSection {
+  margin-top: 20px;
+}
+
+#quantity {
+  width: 60px;
+  margin: 10px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#orderBtn {
+  background: #ff6699;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#orderBtn:hover {
+  background: #ff3385;
+}
+
+#output {
+  margin-top: 30px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+#teddy {
+  font-size: 2rem;
+  margin-top: 20px;
+}
+
+footer {
+  margin-top: 40px;
+  background: #ffd6e7;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.hidden {
+  display: none;
+}

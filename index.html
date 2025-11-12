@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🧸 Legend Café ☕</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧸 Legend Café ☕</h1>
+    <p class="subtitle">Where smiles are served warm 💖</p>
+
+    <div id="statusBar">
+      <span id="level">Level: 1</span> |
+      <span id="coins">Coins: 0 🪙</span>
+    </div>
+
+    <div class="menu">
+      <button class="item" data-name="Tea" data-price="150">🍵 Tea - Rs.150</button>
+      <button class="item" data-name="Coffee" data-price="200">☕ Coffee - Rs.200</button>
+      <button class="item" data-name="Juice" data-price="100">🧃 Juice - Rs.100</button>
+      <button class="item" data-name="Lemonade" data-price="150">🥤 Lemonade - Rs.150</button>
+      <button class="item" data-name="Ice Cream" data-price="150">🍨 Ice Cream - Rs.150</button>
+      <button class="item" data-name="Soda" data-price="80">🍸 Soda - Rs.80</button>
+    </div>
+
+    <div id="orderSection" class="hidden">
+      <p id="selectedItem"></p>
+      <label for="quantity">Enter quantity:</label>
+      <input type="number" id="quantity" min="1" value="1" />
+      <button id="orderBtn">Place Order</button>
+    </div>
+
+    <div id="output"></div>
+    <div id="teddy"></div>
+    <div id="levelUpMessage"></div>
+  </div>
+
+  <footer>🌸 Thank You for Visiting Legend Café 🌸</footer>
+  <script src="script.js"></script>
+</body>
+</html>
